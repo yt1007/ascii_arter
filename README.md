@@ -16,3 +16,7 @@ CCC  H  H  IIIIIIIIII
 ## Instructions
 
 `cc -I. -o ascii_arter ascii_arter.c && ./ascii_arter chimken`
+
+## Demo
+
+![ascii_arter Demo Screen](ascii_arter.png)
