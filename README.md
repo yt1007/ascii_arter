@@ -5,13 +5,7 @@ learned to code in C.
 
 ## Problem
 
-Insert whatever string u want  
-Example  
-Chicken  
-Then it goes  
-CCC  H  H  IIIIIIIII  
-C    HHHH  
-CCC  H  H  IIIIIIIIII  
+![Problem Statement](problem_statement.png)
 
 ## Instructions
 
